@@ -1,0 +1,7 @@
+# 打包成品：放在 Releases，不进代码库
+*.exe
+*.zip
+*.zip.tmp
+/一条满区.html
+/一颗小冻.html
+node_modules/
